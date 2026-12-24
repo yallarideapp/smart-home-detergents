@@ -351,3 +351,59 @@ form>.btn-row{margin-top:12px}
 .devices{list-style:none;margin:0;padding:0}
 .devices li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px;border-block-start:1px solid var(--line)}
 .gate-card .tick{margin-block:4px 0}
+
+/* The customer's account, on the site. Each site sets the --sa-* colours to its own. */
+.sa{line-height:1.7}
+.sa-slim{max-width:560px}
+.sa h1{margin:0 0 20px}
+.sa h1:focus{outline:none}
+.sa h2{margin:0 0 14px;font-size:1.25em}
+.sa p{margin:0 0 16px}
+.sa-form{display:grid;gap:16px;margin:0 0 18px}
+.sa-form>p{margin:0}
+.sa-f{display:grid;gap:6px;min-width:0}
+.sa-f label{font-weight:600}
+.sa-f input{box-sizing:border-box;width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--sa-line,#8a8a8a);border-radius:var(--sa-round,6px);background:var(--sa-field,#fff);color:var(--sa-field-ink,#1a1a1a);font:inherit;font-size:16px}
+[dir=rtl] .sa-f input[dir=ltr]{text-align:right}
+.sa-f small{color:var(--sa-muted,#5d5d5d)}
+.sa-tick{display:flex;gap:10px;align-items:flex-start}
+.sa-tick input{flex:none;width:22px;height:22px;margin:3px 0 0;accent-color:var(--sa-main,#222)}
+.sa-tick a,.sa-line a,.sa-good a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+.sa-tabs{display:grid;grid-template-columns:1fr 1fr;margin:0 0 20px;border-bottom:2px solid var(--sa-main,#222)}
+.sa-tabs button{min-height:48px;padding:10px;border:0;border-radius:var(--sa-round,6px) var(--sa-round,6px) 0 0;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.sa-tabs [aria-selected=true]{background:var(--sa-main,#222);color:var(--sa-main-ink,#fff)}
+.sa-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:1px solid var(--sa-main,#222);border-radius:var(--sa-round,6px);background:var(--sa-main,#222);color:var(--sa-main-ink,#fff);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.sa-ghost{background:none;color:inherit;border-color:currentColor}
+.sa button:disabled{opacity:.6;cursor:default}
+.sa-link{min-height:44px;padding:6px 0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.sa-bad,.sa-good{padding:12px 16px;border-inline-start:4px solid var(--sa-warn,#b3261e);background:var(--sa-soft,rgba(127,127,127,.12))}
+.sa-good{border-color:var(--sa-main,#222)}
+.sa-split{display:grid;gap:32px;align-items:start}
+.sa-split>*{min-width:0}
+.sa-card{padding:22px;border:1px solid var(--sa-line,#8a8a8a);border-radius:var(--sa-round,6px)}
+.sa-mail{overflow-wrap:anywhere;font-weight:600}
+[dir=rtl] .sa-mail{text-align:right}
+.sa-order{border-top:1px solid var(--sa-line,#8a8a8a)}
+.sa-order:last-of-type{border-bottom:1px solid var(--sa-line,#8a8a8a);margin-bottom:18px}
+.sa-order summary{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding:14px 2px;cursor:pointer}
+.sa-order summary i{font-style:normal;padding:0 10px;border-radius:99px;background:var(--sa-soft,rgba(127,127,127,.14))}
+.sa-order summary strong{margin-inline-start:auto}
+.sa-order ul{margin:0;padding:0 2px 16px;list-style:none;display:grid;gap:6px}
+.sa-more{margin:0 0 18px;border-top:1px solid var(--sa-line,#8a8a8a)}
+.sa-more summary{padding:14px 0;font-weight:600;cursor:pointer}
+.sa-line{margin:0 0 18px}
+.sa :focus-visible,.sa-line a:focus-visible{outline:3px solid var(--sa-main,#222);outline-offset:3px}
+@media (min-width:900px){.sa-split{grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr)}}
+/* the owner's list of customers */
+.sa-people{margin:18px 0;padding:0;list-style:none}
+.sa-people li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) auto auto auto auto;gap:6px 18px;align-items:center;padding:12px 0;border-top:1px solid var(--sa-line,#8a8a8a)}
+.sa-people li>*{min-width:0;overflow-wrap:anywhere}
+.sa-people a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:4px}
+.sa-people i{font-style:normal;padding:2px 10px;border-radius:99px;background:var(--sa-soft,rgba(127,127,127,.14))}
+[dir=rtl] .sa-people [dir=ltr]{text-align:right}
+.sa-sure{grid-column:1/-1}
+.sa-none{margin:18px 0}
+@media (max-width:860px){.sa-people li{grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:14px 0}.sa-people li>*{grid-column:1/-1;justify-self:start}.sa-people li>b{grid-column:1}.sa-people li>.sa-link{grid-row:1;grid-column:2;padding:0}}
+/* accounts: this shop's colours */
+.sa,.sa-line{--sa-main:var(--red,var(--brand));--sa-line:#b5ccd6;--sa-soft:var(--mist,var(--sand));--sa-muted:var(--mute,var(--muted));--sa-round:6px;--sa-main-ink:#fff;--sa-field:#fff;--sa-field-ink:var(--ink)}
+#shopper{padding-block-start:clamp(28px,4.4vw,62px)}
