@@ -715,3 +715,13 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 /* accounts: this shop's colours */
 .sa,.sa-line{--sa-main:var(--red,var(--brand));--sa-line:#b5ccd6;--sa-soft:var(--mist,var(--sand));--sa-muted:var(--mute,var(--muted));--sa-round:6px;--sa-main-ink:#fff;--sa-field:#fff;--sa-field-ink:var(--ink)}
 #shopper{padding-block-start:clamp(28px,4.4vw,62px)}
+
+/* ---------- photos are shown whole ----------
+   A product's photo is the picture the shop posted, uncut: in the lists, on its own page and in the bag (Jafar, 27 Dec 2026).
+   --pic is the shape of its place in the lists: the shape most of this shop's photos have. The home page follows the same rule: its shapes hold the whole photo. */
+:root{--pic:1}
+/* -- the home page: its shapes hold the whole photo -- */
+.film img,.tile-pic img{object-fit:contain}
+.post{aspect-ratio:var(--pic)}
+.fold{grid-template-columns:104px 1fr;border-start-start-radius:16px;border-end-start-radius:16px}
+.fold .film img{object-position:50% 50%}
