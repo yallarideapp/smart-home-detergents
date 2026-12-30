@@ -1,0 +1,36 @@
+{
+  "name": "سمارت",
+  "short_name": "سمارت",
+  "description": "نموذج تصوّري للعرض، وليس الموقع الرسمي للمتجر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d9121d",
+  "theme_color": "#d9121d",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/brand/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
